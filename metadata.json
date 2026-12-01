@@ -1,0 +1,6 @@
+{
+  "name": "SheetCue — Custom Excel Template Generator, Live Preview & XLSX Builder",
+  "description": "Free 100% client-side custom Excel template generator with dynamic formulas, dropdown validation, summary totals, live preview, and direct .xlsx/.csv export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
