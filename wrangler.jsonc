@@ -6,6 +6,6 @@
     "not_found_handling": "single-page-application"
   },
   "build": {
-    "command": "npm install --no-audit --no-fund && npm run build"
+    "command": "(test -d node_modules || npm ci --no-audit --no-fund) && npm run build"
   }
 }
